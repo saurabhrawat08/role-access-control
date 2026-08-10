@@ -1,0 +1,56 @@
+.accessControlsTable {
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-6);
+  margin-top: var(--spacing-6);
+}
+
+.accessControlsTable__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-4);
+}
+
+.accessControlsTable__header h3 { font-size: 15px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th {
+  text-align: left;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  padding: var(--spacing-3);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+td {
+  padding: var(--spacing-3);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.accessControlsTable__row:hover { background: #f9fafb; }
+
+.accessControlsTable__actions {
+  display: flex;
+  gap: var(--spacing-3);
+  color: var(--color-text-muted);
+}
+
+.accessControlsTable__actions svg { cursor: pointer; }
+.accessControlsTable__actions svg:hover { color: var(--color-primary); }
+
+/* Reflow: below 768px, table becomes stacked cards instead of horizontal scroll,
+   since rows have few fields and stacking keeps every value readable on small screens */
+@media (max-width: 768px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  tr { margin-bottom: var(--spacing-4); border: 1px solid var(--color-border-light); border-radius: var(--radius-sm); }
+  td { display: flex; justify-content: space-between; }
+  td::before { content: attr(data-label); font-weight: 600; color: var(--color-text-muted); }
+}

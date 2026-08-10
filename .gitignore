@@ -1,0 +1,6 @@
+output/node_modules/
+output/dist/
+output/.env
+output/.env.local
+output/.env.development
+output/.env.production

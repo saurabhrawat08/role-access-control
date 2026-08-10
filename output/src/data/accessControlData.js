@@ -1,0 +1,68 @@
+const accessControlsData = [
+  {
+    id: 1,
+    caseCategory: "NRI",
+    caseSubCategory: "Address Update",
+    fieldName: "Address",
+    accessType: "No Access",
+    maskingPreview: "XXXX XXXX XXXX XXXX",
+  },
+  {
+    id: 2,
+    caseCategory: "NRI",
+    caseSubCategory: "Address Update",
+    fieldName: "Aadhaar Number",
+    accessType: "No Access",
+    maskingPreview: "XXXX XXXX XXXX",
+  },
+  {
+    id: 3,
+    caseCategory: "NRI",
+    caseSubCategory: "Address Update",
+    fieldName: "Account Number",
+    accessType: "No Access",
+    maskingPreview: "XXXX XXXX XXXX XXXX",
+  },
+  {
+    id: 4,
+    caseCategory: "NRI",
+    caseSubCategory: "Address Update",
+    fieldName: "Related Party",
+    accessType: "No Access",
+    maskingPreview: "XXXXXXXXXX",
+  },
+  {
+    id: 5,
+    caseCategory: "Corporate",
+    caseSubCategory: "Stop Check",
+    fieldName: "Name",
+    accessType: "No Access",
+    maskingPreview: "XXXX XXXXX XXXXX",
+  },
+  {
+    id: 6,
+    caseCategory: "Corporate",
+    caseSubCategory: "Stop Check",
+    fieldName: "DOB",
+    accessType: "No Access",
+    maskingPreview: "XX-XX-XXXX",
+  },
+  {
+    id: 7,
+    caseCategory: "Corporate",
+    caseSubCategory: "Stop Check",
+    fieldName: "Aadhar Number",
+    accessType: "No Access",
+    maskingPreview: "XXXX XXXX XXXX",
+  },
+  {
+    id: 8,
+    caseCategory: "Corporate",
+    caseSubCategory: "Stop Check",
+    fieldName: "Phone Number",
+    accessType: "No Access",
+    maskingPreview: "XX XXXXX XXXXX",
+  },
+];
+
+export default accessControlsData;

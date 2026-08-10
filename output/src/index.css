@@ -1,0 +1,31 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --color-primary: #3466ec;
+  --color-primary-hover: #5471d1;
+  --color-border: #d1d5db;
+  --color-border-light: #e5e7eb;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-bg-page: #f4f5f7;
+  --color-bg-panel: #ffffff;
+  --color-chip-bg: #eef2ff;
+  --color-link: #2563eb;
+  --color-search-panel-bg: #f1f6fa;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  --font-base: "Segoe UI", Roboto, Arial, sans-serif;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+}
+
+body {
+  font-family: var(--font-base);
+  background: var(--color-bg-page);
+  color: var(--color-text);
+}
